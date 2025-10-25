@@ -1,0 +1,9 @@
+# dependencias de Node
+/node_modules
+
+# Archivo de variables de entorno (¡CRUCIAL para seguridad!)
+.env
+
+# Logs y caches
+npm-debug.log*
+yarn-error.log*
